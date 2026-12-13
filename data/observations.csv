@@ -1,0 +1,37 @@
+observation_id,brand,product,category,pack_g,mrp_inr,selling_price_inr,channel,source_url,observed_at,data_status
+SN-001,Kern & Kite,Classic sea salt,Roasted makhana,60,130,109,Marketplace,,2026-12-07,synthetic
+SN-002,MelloMill,Peri peri,Roasted makhana,60,149,119,Quick commerce,,2026-12-08,synthetic
+SN-003,Peel & Pine,Cream and onion,Roasted makhana,80,185,159,Quick commerce,,2026-12-10,synthetic
+SN-004,Grain Finch,Himalayan salt,Roasted makhana,80,179,135,Marketplace,,2026-12-09,synthetic
+SN-005,Nib & Grove,Cracked pepper,Roasted makhana,80,210,189,Quick commerce,,2026-12-13,synthetic
+SN-006,Salt Orchard,Smoked chilli,Roasted makhana,80,195,169,Brand store,,2026-12-12,synthetic
+SN-007,Kern & Kite,Lime and chilli,Roasted makhana,80,179,149,Quick commerce,,2026-12-11,synthetic
+SN-008,MelloMill,Pudina crunch,Roasted makhana,160,310,279,Marketplace,,2026-12-07,synthetic
+SN-009,Peel & Pine,Curry leaf,Roasted makhana,180,345,299,Marketplace,,2026-12-09,synthetic
+SN-010,Grain Finch,Roasted cumin,Roasted makhana,200,399,339,Quick commerce,,2026-12-10,synthetic
+SN-011,Nib & Grove,Truffle salt,Roasted makhana,200,429,389,Brand store,,2026-12-11,synthetic
+SN-012,Salt Orchard,Classic salted,Roasted makhana,50,,99,Marketplace,,2026-12-12,synthetic
+SN-013,MelloMill,Everyday nut mix,Mixed nuts,100,199,149,Marketplace,,2026-12-07,synthetic
+SN-014,Kern & Kite,Almond cashew duo,Mixed nuts,100,209,179,Brand store,,2026-12-10,synthetic
+SN-015,Salt Orchard,Lightly salted nuts,Mixed nuts,150,329,249,Quick commerce,,2026-12-12,synthetic
+SN-016,Nib & Grove,Premium nut medley,Mixed nuts,200,499,399,Brand store,,2026-12-08,synthetic
+SN-017,Grain Finch,Unsalted nut blend,Mixed nuts,200,399,319,Marketplace,,2026-12-13,synthetic
+SN-018,Peel & Pine,Chilli garlic nuts,Mixed nuts,200,449,359,Quick commerce,,2026-12-11,synthetic
+SN-019,Kern & Kite,Five nut selection,Mixed nuts,250,499,379,Marketplace,,2026-12-09,synthetic
+SN-020,MelloMill,Roasted nut medley,Mixed nuts,250,515,425,Brand store,,2026-12-13,synthetic
+SN-021,Nib & Grove,Cashew walnut mix,Mixed nuts,300,649,599,Quick commerce,,2026-12-10,synthetic
+SN-022,Peel & Pine,Family nut selection,Mixed nuts,400,799,619,Marketplace,,2026-12-09,synthetic
+SN-023,Peel & Pine,Berry fuel,Trail mix,50,80,75,Quick commerce,,2026-12-08,synthetic
+SN-024,Salt Orchard,Seeds and raisins,Trail mix,75,109,99,Marketplace,,2026-12-07,synthetic
+SN-025,Grain Finch,Cocoa trek mix,Trail mix,100,159,139,Marketplace,,2026-12-10,synthetic
+SN-026,MelloMill,Cranberry crunch,Trail mix,100,169,159,Quick commerce,,2026-12-12,synthetic
+SN-027,Kern & Kite,Tropical trail mix,Trail mix,150,225,189,Marketplace,,2026-12-13,synthetic
+SN-028,Peel & Pine,Apricot and almond,Trail mix,200,319,279,Brand store,,2026-12-09,synthetic
+SN-029,Salt Orchard,Honey seed mix,Trail mix,200,289,259,Quick commerce,,2026-12-11,synthetic
+SN-030,Nib & Grove,Mountain fruit mix,Trail mix,250,395,349,Brand store,,2026-12-12,synthetic
+SN-031,Grain Finch,Chilli chana,Roasted chana,100,55,45,Marketplace,,2026-12-08,synthetic
+SN-032,Nib & Grove,Black pepper gram,Roasted chana,100,,49,Quick commerce,,2026-12-12,synthetic
+SN-033,Kern & Kite,Jeera chana,Roasted chana,150,79,69,Brand store,,2026-12-07,synthetic
+SN-034,Salt Orchard,Salted Bengal gram,Roasted chana,200,99,89,Marketplace,,2026-12-11,synthetic
+SN-035,MelloMill,Masala chana,Roasted chana,250,120,109,Marketplace,,2026-12-13,synthetic
+SN-036,Grain Finch,Classic roasted gram,Roasted chana,400,180,180,Brand store,,2026-12-10,synthetic
